@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/shaileshkasbekar/Leetcode/tree/master/0046-permutations) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/shaileshkasbekar/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## Backtracking
 |  |
 | ------- |
@@ -27,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/shaileshkasbekar/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
+## Sorting
+|  |
+| ------- |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/shaileshkasbekar/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 <!---LeetCode Topics End-->
