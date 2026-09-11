@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/shaileshkasbekar/Leetcode/tree/master/0046-permutations) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/shaileshkasbekar/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [3483-unique-3-digit-even-numbers](https://github.com/shaileshkasbekar/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Backtracking
 |  |
 | ------- |
@@ -32,4 +33,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/shaileshkasbekar/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
+## Hash Table
+|  |
+| ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/shaileshkasbekar/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+## Recursion
+|  |
+| ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/shaileshkasbekar/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+## Enumeration
+|  |
+| ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/shaileshkasbekar/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
