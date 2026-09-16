@@ -69,4 +69,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shaileshkasbekar/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
+## Database
+|  |
+| ------- |
+| [0577-employee-bonus](https://github.com/shaileshkasbekar/Leetcode/tree/master/0577-employee-bonus) |
 <!---LeetCode Topics End-->
