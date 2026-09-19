@@ -76,4 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0577-employee-bonus](https://github.com/shaileshkasbekar/Leetcode/tree/master/0577-employee-bonus) |
+## Linked List
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/shaileshkasbekar/Leetcode/tree/master/0707-design-linked-list) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/shaileshkasbekar/Leetcode/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
