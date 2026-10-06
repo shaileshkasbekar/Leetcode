@@ -43,12 +43,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/shaileshkasbekar/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0791-custom-sort-string](https://github.com/shaileshkasbekar/Leetcode/tree/master/0791-custom-sort-string) |
 | [0922-sort-array-by-parity-ii](https://github.com/shaileshkasbekar/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shaileshkasbekar/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Hash Table
 |  |
 | ------- |
 | [0697-degree-of-an-array](https://github.com/shaileshkasbekar/Leetcode/tree/master/0697-degree-of-an-array) |
+| [0791-custom-sort-string](https://github.com/shaileshkasbekar/Leetcode/tree/master/0791-custom-sort-string) |
 | [0859-buddy-strings](https://github.com/shaileshkasbekar/Leetcode/tree/master/0859-buddy-strings) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/shaileshkasbekar/Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shaileshkasbekar/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0791-custom-sort-string](https://github.com/shaileshkasbekar/Leetcode/tree/master/0791-custom-sort-string) |
 | [0859-buddy-strings](https://github.com/shaileshkasbekar/Leetcode/tree/master/0859-buddy-strings) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/shaileshkasbekar/Leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shaileshkasbekar/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
