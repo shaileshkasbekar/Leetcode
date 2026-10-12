@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/shaileshkasbekar/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0633-sum-of-square-numbers](https://github.com/shaileshkasbekar/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/shaileshkasbekar/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shaileshkasbekar/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Binary Tree
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/shaileshkasbekar/Leetcode/tree/master/0258-add-digits) |
+| [0633-sum-of-square-numbers](https://github.com/shaileshkasbekar/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shaileshkasbekar/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/shaileshkasbekar/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Simulation
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0633-sum-of-square-numbers](https://github.com/shaileshkasbekar/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0905-sort-array-by-parity](https://github.com/shaileshkasbekar/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/shaileshkasbekar/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shaileshkasbekar/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
