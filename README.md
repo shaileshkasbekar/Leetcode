@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/shaileshkasbekar/Leetcode/tree/master/0046-permutations) |
 | [0137-single-number-ii](https://github.com/shaileshkasbekar/Leetcode/tree/master/0137-single-number-ii) |
+| [0334-increasing-triplet-subsequence](https://github.com/shaileshkasbekar/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0697-degree-of-an-array](https://github.com/shaileshkasbekar/Leetcode/tree/master/0697-degree-of-an-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/shaileshkasbekar/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/shaileshkasbekar/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -153,6 +154,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/shaileshkasbekar/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/shaileshkasbekar/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/shaileshkasbekar/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/shaileshkasbekar/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
