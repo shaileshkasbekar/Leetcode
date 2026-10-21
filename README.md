@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/shaileshkasbekar/Leetcode/tree/master/0258-add-digits) |
 | [0633-sum-of-square-numbers](https://github.com/shaileshkasbekar/Leetcode/tree/master/0633-sum-of-square-numbers) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/shaileshkasbekar/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shaileshkasbekar/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/shaileshkasbekar/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/shaileshkasbekar/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0791-custom-sort-string](https://github.com/shaileshkasbekar/Leetcode/tree/master/0791-custom-sort-string) |
 | [0859-buddy-strings](https://github.com/shaileshkasbekar/Leetcode/tree/master/0859-buddy-strings) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/shaileshkasbekar/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/shaileshkasbekar/Leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1768-merge-strings-alternately](https://github.com/shaileshkasbekar/Leetcode/tree/master/1768-merge-strings-alternately) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shaileshkasbekar/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -165,4 +167,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/shaileshkasbekar/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/shaileshkasbekar/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/shaileshkasbekar/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
