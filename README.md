@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/shaileshkasbekar/Leetcode/tree/master/0046-permutations) |
 | [0137-single-number-ii](https://github.com/shaileshkasbekar/Leetcode/tree/master/0137-single-number-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/shaileshkasbekar/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shaileshkasbekar/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/shaileshkasbekar/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0697-degree-of-an-array](https://github.com/shaileshkasbekar/Leetcode/tree/master/0697-degree-of-an-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/shaileshkasbekar/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shaileshkasbekar/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/shaileshkasbekar/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0791-custom-sort-string](https://github.com/shaileshkasbekar/Leetcode/tree/master/0791-custom-sort-string) |
 | [0905-sort-array-by-parity](https://github.com/shaileshkasbekar/Leetcode/tree/master/0905-sort-array-by-parity) |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/shaileshkasbekar/Leetcode/tree/master/0258-add-digits) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shaileshkasbekar/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0633-sum-of-square-numbers](https://github.com/shaileshkasbekar/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/shaileshkasbekar/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shaileshkasbekar/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
