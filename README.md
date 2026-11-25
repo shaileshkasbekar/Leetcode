@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0178-rank-scores](https://github.com/shaileshkasbekar/Leetcode/tree/master/0178-rank-scores) |
 | [0180-consecutive-numbers](https://github.com/shaileshkasbekar/Leetcode/tree/master/0180-consecutive-numbers) |
 | [0182-duplicate-emails](https://github.com/shaileshkasbekar/Leetcode/tree/master/0182-duplicate-emails) |
+| [0185-department-top-three-salaries](https://github.com/shaileshkasbekar/Leetcode/tree/master/0185-department-top-three-salaries) |
 | [0196-delete-duplicate-emails](https://github.com/shaileshkasbekar/Leetcode/tree/master/0196-delete-duplicate-emails) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/shaileshkasbekar/Leetcode/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0577-employee-bonus](https://github.com/shaileshkasbekar/Leetcode/tree/master/0577-employee-bonus) |
