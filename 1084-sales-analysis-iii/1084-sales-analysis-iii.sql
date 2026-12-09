@@ -1,0 +1,2 @@
+# Write your MySQL query statement below
+select distinct P.product_id,P.product_name from Product P inner join Sales S on S.product_id=P.product_id where P.product_id not in (select product_id from Sales where sale_date<'2019-01-01' or sale_date>'2019-03-31');
