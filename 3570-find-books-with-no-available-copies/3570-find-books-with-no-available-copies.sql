@@ -16,4 +16,4 @@ GROUP BY
     L.genre,
     L.publication_year,
     L.total_copies
-HAVING L.total_copies=COUNT(B.borrower_name) ORDER BY current_borrowers DESC, L.title ASC;
+HAVING L.total_copies-COUNT(B.borrower_name)=0 ORDER BY current_borrowers DESC, L.title ASC;
